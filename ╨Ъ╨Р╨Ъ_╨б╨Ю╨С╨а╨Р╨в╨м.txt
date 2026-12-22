@@ -1,0 +1,11 @@
+1. Установи JDK 8.
+2. Скачай Forge MDK для 1.16.5 (рекомендуемая 36.2.x) с files.minecraftforge.net и распакуй.
+3. Удали в нём папку src и положи вместо неё папку src из этого архива.
+4. В папке MDK выполни:  gradlew build   (Linux/Mac: ./gradlew build)
+5. Готовый .jar из build/libs положи в .minecraft/mods (нужен Forge 1.16.5).
+
+Если русский текст в игре превратился в кракозябры, добавь в конец build.gradle:
+tasks.withType(JavaCompile) { options.encoding = 'UTF-8' }
+
+Управление: H (зажать) - стихии, N - задания, Z X C V B - способности, G - ульта.
+Клавиши меняются в настройках управления.
